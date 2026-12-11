@@ -1,0 +1,24 @@
+{
+  "sena": "Y",
+  "persona": "Yair",
+  "resultado": "forzada",
+  "fecha": "2026-09-30T08:43:40",
+  "resolucion": [
+    1920,
+    1080
+  ],
+  "espejo": true,
+  "prediccion": {
+    "sena": "H",
+    "confianza": 1.0
+  },
+  "encuadre": "ok",
+  "mano_en": "pecho",
+  "modelos": {
+    "static": "2026-09-30T08:40:34",
+    "dynamic": "2026-09-30T08:41:33"
+  },
+  "captura": "data/practice/captures/Y/Yair__practica_1790779420842.jpg",
+  "puntos": "data/practice/landmarks/Y/Yair__practica_1790779420842.csv",
+  "guante": "data/practice/glove/Yair/Y/Yair__practica_1790779420842/glove.csv"
+}

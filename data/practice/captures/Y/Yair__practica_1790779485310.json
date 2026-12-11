@@ -1,0 +1,24 @@
+{
+  "sena": "Y",
+  "persona": "Yair",
+  "resultado": "reconocida",
+  "fecha": "2026-09-30T08:44:45",
+  "resolucion": [
+    1920,
+    1080
+  ],
+  "espejo": true,
+  "prediccion": {
+    "sena": "Y",
+    "confianza": 1.0
+  },
+  "encuadre": "ok",
+  "mano_en": "pecho",
+  "modelos": {
+    "static": "2026-09-30T08:40:34",
+    "dynamic": "2026-09-30T08:41:33"
+  },
+  "captura": "data/practice/captures/Y/Yair__practica_1790779485310.jpg",
+  "puntos": "data/practice/landmarks/Y/Yair__practica_1790779485310.csv",
+  "guante": "data/practice/glove/Yair/Y/Yair__practica_1790779485310/glove.csv"
+}

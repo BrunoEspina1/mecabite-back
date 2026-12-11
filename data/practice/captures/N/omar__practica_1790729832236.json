@@ -1,0 +1,23 @@
+{
+  "sena": "N",
+  "persona": "omar",
+  "resultado": "reconocida",
+  "fecha": "2026-09-29T18:57:12",
+  "resolucion": [
+    1920,
+    1080
+  ],
+  "espejo": true,
+  "prediccion": {
+    "sena": "N",
+    "confianza": 1.0
+  },
+  "encuadre": "ok",
+  "mano_en": "arriba, lejos del cuerpo",
+  "modelos": {
+    "static": "2026-09-29T18:21:51",
+    "dynamic": "2026-09-29T18:22:28"
+  },
+  "captura": "data/practice/captures/N/omar__practica_1790729832236.jpg",
+  "puntos": "data/practice/landmarks/N/omar__practica_1790729832236.csv"
+}

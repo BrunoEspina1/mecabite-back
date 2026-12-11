@@ -1,0 +1,24 @@
+{
+  "sena": "X",
+  "persona": "Bruno",
+  "resultado": "forzada",
+  "fecha": "2026-09-30T05:38:18",
+  "resolucion": [
+    1920,
+    1080
+  ],
+  "espejo": true,
+  "prediccion": {
+    "sena": "Q",
+    "confianza": 0.983
+  },
+  "encuadre": "ok",
+  "mano_en": "pecho",
+  "modelos": {
+    "static": "2026-09-30T05:33:06",
+    "dynamic": "2026-09-30T05:34:01"
+  },
+  "captura": "data/practice/captures/X/Bruno__practica_1790768298616.mp4",
+  "puntos": "data/practice/landmarks/X/Bruno__practica_1790768298616.csv",
+  "guante": "data/practice/glove/Bruno/X/Bruno__practica_1790768298616/glove.csv"
+}

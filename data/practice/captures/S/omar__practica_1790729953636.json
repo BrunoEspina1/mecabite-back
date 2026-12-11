@@ -1,0 +1,23 @@
+{
+  "sena": "S",
+  "persona": "omar",
+  "resultado": "reconocida",
+  "fecha": "2026-09-29T18:59:13",
+  "resolucion": [
+    1920,
+    1080
+  ],
+  "espejo": true,
+  "prediccion": {
+    "sena": "S",
+    "confianza": 0.874
+  },
+  "encuadre": "ok",
+  "mano_en": "lado de la cara",
+  "modelos": {
+    "static": "2026-09-29T18:21:51",
+    "dynamic": "2026-09-29T18:22:28"
+  },
+  "captura": "data/practice/captures/S/omar__practica_1790729953636.jpg",
+  "puntos": "data/practice/landmarks/S/omar__practica_1790729953636.csv"
+}

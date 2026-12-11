@@ -1,0 +1,23 @@
+{
+  "sena": "Z",
+  "persona": "diego",
+  "resultado": "reconocida",
+  "fecha": "2026-09-29T21:08:40",
+  "resolucion": [
+    1920,
+    1080
+  ],
+  "espejo": true,
+  "prediccion": {
+    "sena": "Z",
+    "confianza": 1.0
+  },
+  "encuadre": "ok",
+  "mano_en": "lejos del cuerpo",
+  "modelos": {
+    "static": "2026-09-29T20:50:13",
+    "dynamic": "2026-09-29T20:51:00"
+  },
+  "captura": "data/practice/captures/Z/diego__practica_1790737720155.mp4",
+  "puntos": "data/practice/landmarks/Z/diego__practica_1790737720155.csv"
+}

@@ -1,0 +1,24 @@
+{
+  "sena": "mama",
+  "persona": "yair",
+  "resultado": "forzada",
+  "fecha": "2026-09-30T08:37:16",
+  "resolucion": [
+    1920,
+    1080
+  ],
+  "espejo": true,
+  "prediccion": {
+    "sena": "otra",
+    "confianza": 0.883
+  },
+  "encuadre": "ok",
+  "mano_en": "lado de la cara",
+  "modelos": {
+    "static": "2026-09-30T05:33:06",
+    "dynamic": "2026-09-30T08:05:36"
+  },
+  "captura": "data/practice/captures/mama/yair__practica_1790779036013.mp4",
+  "puntos": "data/practice/landmarks/mama/yair__practica_1790779036013.csv",
+  "guante": "data/practice/glove/yair/mama/yair__practica_1790779036013/glove.csv"
+}

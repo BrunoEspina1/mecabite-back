@@ -1,0 +1,23 @@
+{
+  "sena": "O",
+  "persona": "diego",
+  "resultado": "reconocida",
+  "fecha": "2026-09-29T21:02:52",
+  "resolucion": [
+    1920,
+    1080
+  ],
+  "espejo": true,
+  "prediccion": {
+    "sena": "O",
+    "confianza": 1.0
+  },
+  "encuadre": "ok",
+  "mano_en": "arriba, lejos del cuerpo",
+  "modelos": {
+    "static": "2026-09-29T20:50:13",
+    "dynamic": "2026-09-29T20:51:00"
+  },
+  "captura": "data/practice/captures/O/diego__practica_1790737372365.jpg",
+  "puntos": "data/practice/landmarks/O/diego__practica_1790737372365.csv"
+}

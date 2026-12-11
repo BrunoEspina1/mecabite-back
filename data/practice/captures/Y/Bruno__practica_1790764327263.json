@@ -1,0 +1,24 @@
+{
+  "sena": "Y",
+  "persona": "Bruno",
+  "resultado": "reconocida",
+  "fecha": "2026-09-30T04:32:07",
+  "resolucion": [
+    1920,
+    1080
+  ],
+  "espejo": true,
+  "prediccion": {
+    "sena": "H",
+    "confianza": 1.0
+  },
+  "encuadre": "ok",
+  "mano_en": "hombro",
+  "modelos": {
+    "static": "2026-09-29T20:50:13",
+    "dynamic": "2026-09-29T20:51:00"
+  },
+  "captura": "data/practice/captures/Y/Bruno__practica_1790764327263.jpg",
+  "puntos": "data/practice/landmarks/Y/Bruno__practica_1790764327263.csv",
+  "guante": "data/practice/glove/Bruno/Y/Bruno__practica_1790764327263/glove.csv"
+}

@@ -1,0 +1,23 @@
+{
+  "sena": "Z",
+  "persona": "omar",
+  "resultado": "reconocida",
+  "fecha": "2026-09-29T19:01:14",
+  "resolucion": [
+    1920,
+    1080
+  ],
+  "espejo": true,
+  "prediccion": {
+    "sena": "Z",
+    "confianza": 0.998
+  },
+  "encuadre": "ok",
+  "mano_en": "hombro",
+  "modelos": {
+    "static": "2026-09-29T18:21:51",
+    "dynamic": "2026-09-29T18:22:28"
+  },
+  "captura": "data/practice/captures/Z/omar__practica_1790730074436.mp4",
+  "puntos": "data/practice/landmarks/Z/omar__practica_1790730074436.csv"
+}

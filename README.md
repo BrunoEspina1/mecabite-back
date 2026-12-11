@@ -185,7 +185,8 @@ Los umbrales están en [`app/vision/body.py`](app/vision/body.py). `--no-body` l
 
 ### Dataset de videos MSL-dynamic-signs
 
-Los videos de señas dinámicas (J, K, Q, X, Z, Ñ) viven en `data/raw/` (excluido de Git):
+Los videos de señas dinámicas (J, K, Q, X, Z, Ñ) viven en `data/raw/` (excluido de Git).
+De dónde descargar cada dataset y cómo acomodarlo: [`docs/datasets.md`](docs/datasets.md).
 
 - `data/raw/MSL-dynamic-signs/{train,test}/` — vista frontal (622 videos)
 - `data/raw/MSL-dynamic-signs-profile/{J,K,Q,X,Z,Ñ}/` — vista de perfil (620 videos)

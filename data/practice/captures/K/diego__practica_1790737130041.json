@@ -1,0 +1,23 @@
+{
+  "sena": "K",
+  "persona": "diego",
+  "resultado": "reconocida",
+  "fecha": "2026-09-29T20:58:50",
+  "resolucion": [
+    1920,
+    1080
+  ],
+  "espejo": true,
+  "prediccion": {
+    "sena": "K",
+    "confianza": 0.999
+  },
+  "encuadre": "ok",
+  "mano_en": "lejos del cuerpo",
+  "modelos": {
+    "static": "2026-09-29T20:50:13",
+    "dynamic": "2026-09-29T20:51:00"
+  },
+  "captura": "data/practice/captures/K/diego__practica_1790737130041.mp4",
+  "puntos": "data/practice/landmarks/K/diego__practica_1790737130041.csv"
+}

@@ -1087,13 +1087,11 @@ def _review(
             _draw_text(capture_view, "ENTER/ESPACIO guarda | R la repite | N salta | Q sale", 70)
             panel = _glove_review_panel(glove_packets, capture_view.shape[0], glove_page)
             view_height = max(capture_view.shape[0], panel.shape[0])
-            view = np.zeros(
-                (view_height, capture_view.shape[1] + panel_width, 3), dtype=np.uint8
-            )
+            view = np.zeros((view_height, capture_view.shape[1] + panel_width, 3), dtype=np.uint8)
             capture_y = (view_height - capture_view.shape[0]) // 2
-            view[
-                capture_y : capture_y + capture_view.shape[0], : capture_view.shape[1]
-            ] = capture_view
+            view[capture_y : capture_y + capture_view.shape[0], : capture_view.shape[1]] = (
+                capture_view
+            )
             view[: panel.shape[0], capture_view.shape[1] :] = panel
         cv2.imshow(PRACTICE_WINDOW, view)
         key = cv2.waitKey(delay) & 0xFF
@@ -1649,6 +1647,14 @@ def main() -> None:
         "--source", type=Path, default=PRACTICE_DIR / "glove", help="grabaciones de practica_guante"
     )
 
+    test_parser = subparsers.add_parser(
+        "glove-test", help="probar la conexión BLE con el guante e imprimir los paquetes"
+    )
+    test_parser.add_argument("--seconds", type=float, default=20.0)
+    test_parser.add_argument(
+        "--quiet", action="store_true", help="no imprimir cada paquete, solo el resumen"
+    )
+
     clear_parser = subparsers.add_parser(
         "clear", help="borrar todo lo guardado por practice (no toca los datasets)"
     )
@@ -1738,6 +1744,10 @@ def main() -> None:
         from app.vision.glove_reference import run
 
         run(args.sign, args.live, args.seconds, args.source)
+    elif args.command == "glove-test":
+        from app.vision.glove import test_connection
+
+        raise SystemExit(test_connection(args.seconds, verbose=not args.quiet))
     elif args.command == "clear":
         clear_practice(args.yes)
     else:

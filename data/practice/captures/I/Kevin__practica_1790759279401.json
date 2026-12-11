@@ -1,0 +1,24 @@
+{
+  "sena": "I",
+  "persona": "Kevin",
+  "resultado": "reconocida",
+  "fecha": "2026-09-30T03:07:59",
+  "resolucion": [
+    1920,
+    1080
+  ],
+  "espejo": true,
+  "prediccion": {
+    "sena": "I",
+    "confianza": 0.914
+  },
+  "encuadre": "ok",
+  "mano_en": "arriba, lejos del cuerpo",
+  "modelos": {
+    "static": "2026-09-29T20:50:13",
+    "dynamic": "2026-09-29T20:51:00"
+  },
+  "captura": "data/practice/captures/I/Kevin__practica_1790759279401.jpg",
+  "puntos": "data/practice/landmarks/I/Kevin__practica_1790759279401.csv",
+  "guante": "data/practice/glove/Kevin/I/Kevin__practica_1790759279401/glove.csv"
+}

@@ -229,3 +229,22 @@ def write_packets(path: Path, packets: list[tuple[int, int, list[float]]]) -> No
         writer.writerow(["t_ms", "emisor", *GLOVE_VALUES])
         for t_ms, emitter, values in packets:
             writer.writerow([t_ms, emitter, *values])
+
+
+def test_connection(seconds: float = 20.0, verbose: bool = True) -> int:
+    """Se conecta al guante `seconds` segundos e imprime los paquetes; 0 si llegó alguno."""
+    from app.core.config import settings
+
+    collector = GloveCollector(
+        settings.glove_device_name, settings.glove_characteristic_uuid, verbose=verbose
+    )
+    collector.start()
+    time.sleep(seconds)
+    collector.close()
+    emitters = sorted({emitter for _, emitter, _ in collector.packets})
+    print(
+        f"{len(collector.packets)} paquetes (emisores {emitters or 'ninguno'}), "
+        f"{collector.dropped} descartados"
+        + (f", error: {collector.error}" if collector.error else "")
+    )
+    return 0 if collector.packets else 1
